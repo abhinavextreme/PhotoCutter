@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhotoCutter Sample</string>
+    <string name="launch_compose">Launch Compose Editor</string>
+    <string name="launch_xml">Launch XML Editor View</string>
+    <string name="result_placeholder">Pick and edit a photo to see the result here.</string>
+    <string name="result_preview_title">Result preview</string>
+    <string name="original_photo">Original</string>
+    <string name="edited_photo">Edited output</string>
+    <string name="edit_success">Edit completed successfully.</string>
+    <string name="edit_cancelled">Edit cancelled.</string>
+    <string name="edit_error">Error: %1$s</string>
+    <string name="image_saved">Image saved</string>
+    <string name="done">Done</string>
+    <string name="output_uri">Output URI: %1$s</string>
+</resources>
